@@ -2891,10 +2891,6 @@
     "source": "vonwright",
     "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00315.jpg"
   },
-  "birds/pandion-haliaetus-2.webp": {
-    "source": "vonwright",
-    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00083.jpg"
-  },
   "birds/pandion-haliaetus.webp": {
     "source": "gould",
     "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIOsprey.jpg"
@@ -3238,6 +3234,10 @@
   "birds/platycercus-elegans.webp": {
     "source": "gould-australia",
     "url": "https://www.biodiversitylibrary.org/page/48401022"
+  },
+  "birds/platycercus-eximius.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav5Goul/page/n115"
   },
   "birds/plectorhyncha-lanceolata.webp": {
     "source": "gould-australia",
