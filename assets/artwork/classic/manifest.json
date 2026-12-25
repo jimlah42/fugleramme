@@ -1,4 +1,8 @@
 {
+  "birds/acanthagenys-rufogularis.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav4Goul/page/n223"
+  },
   "birds/acanthis-cabaret.webp": {
     "source": "gould",
     "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIIILesser_Redpole.jpg"
@@ -11,9 +15,25 @@
     "source": "gould",
     "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIIIMealy_Redpole.jpg"
   },
+  "birds/acanthiza-chrysorrhoa.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav3Goul/page/n259"
+  },
+  "birds/acanthiza-lineata.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav3Goul/page/n251"
+  },
+  "birds/acanthiza-nana.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav3Goul/page/n247"
+  },
   "birds/acanthiza-pusilla.webp": {
     "source": "gould-australia",
     "url": "https://www.biodiversitylibrary.org/page/48285944"
+  },
+  "birds/acanthorhynchus-tenuirostris.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav4Goul/page/n255"
   },
   "birds/accipiter-nisus-2.webp": {
     "source": "vonwright",
@@ -34,6 +54,10 @@
   "birds/acrocephalus-arundinaceus.webp": {
     "source": "gould",
     "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIIReed_Wren.jpg"
+  },
+  "birds/acrocephalus-australis.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav3Goul/page/n155"
   },
   "birds/acrocephalus-melanopogon.webp": {
     "source": "gould",
@@ -110,6 +134,10 @@
   "birds/agelaius-phoeniceus.webp": {
     "source": "audubon",
     "url": "https://media.audubon.org/boa_illustration/plate-67-red-winged-starling.jpg"
+  },
+  "birds/ailuroedus-crassirostris.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav4Goul/page/n55"
   },
   "birds/aix-galericulata.webp": {
     "source": "dorbigny",
@@ -295,6 +323,10 @@
     "source": "gould",
     "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeVBean_Goose.jpg"
   },
+  "birds/anseranas-semipalmata.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav7Goul/page/n15"
+  },
   "birds/anthochaera-carunculata.webp": {
     "source": "gould-australia",
     "url": "https://digital.lib.ku.edu/ku-gould/14110"
@@ -322,6 +354,10 @@
   "birds/anthus-hodgsoni.webp": {
     "source": "gould",
     "url": "https://commons.wikimedia.org/wiki/File:BirdsAsiaJohnGoIVGoul_0268.jpg"
+  },
+  "birds/anthus-novaeseelandiae.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav3Goul/page/n299"
   },
   "birds/anthus-petrosus-2.webp": {
     "source": "vonwright-rawpixel",
@@ -407,6 +443,10 @@
     "source": "audubon",
     "url": "https://www.audubon.org/art/birds-of-america/great-blue-heron"
   },
+  "birds/ardea-intermedia.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav6Goul/page/n235"
+  },
   "birds/ardea-purpurea.webp": {
     "source": "gould",
     "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVPurple_Heron.jpg"
@@ -430,6 +470,10 @@
   "birds/arenaria-interpres.webp": {
     "source": "gould",
     "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVTurnstone.jpg"
+  },
+  "birds/artamus-cyanopterus.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav2Goul/page/n115"
   },
   "birds/artamus-leucorynchus.webp": {
     "source": "commons-other",
@@ -699,6 +743,10 @@
     "source": "audubon",
     "url": "https://media.audubon.org/boa_illustration/plate-56-red-shouldered-hawk.jpg"
   },
+  "birds/butorides-striata.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav6Goul/page/n271"
+  },
   "birds/cacatua-galerita.webp": {
     "source": "gould-australia",
     "url": "https://www.biodiversitylibrary.org/page/48400934"
@@ -730,6 +778,10 @@
   "birds/calcarius-lapponicus.webp": {
     "source": "gould",
     "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIIILark-heeled_Bunting.jpg"
+  },
+  "birds/calidris-acuminata.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav6Goul/page/n127"
   },
   "birds/calidris-alba-2.webp": {
     "source": "vonwright",
@@ -822,6 +874,10 @@
   "birds/calidris-pusilla.webp": {
     "source": "gould",
     "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVSemipalmated_Sandpiper.jpg"
+  },
+  "birds/calidris-ruficollis.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav6Goul/page/n131"
   },
   "birds/calidris-subruficollis.webp": {
     "source": "gould",
@@ -950,6 +1006,10 @@
   "birds/chalcites-lucidus.webp": {
     "source": "gould-australia",
     "url": "https://www.biodiversitylibrary.org/page/48703171"
+  },
+  "birds/chalcophaps-longirostris.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav5Goul/page/n255"
   },
   "birds/charadrius-hiaticula.webp": {
     "source": "gould",
@@ -1427,6 +1487,10 @@
     "source": "gould-australia",
     "url": "https://www.biodiversitylibrary.org/page/48200560"
   },
+  "birds/daphoenositta-chrysoptera.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav4Goul/page/n415"
+  },
   "birds/delichon-urbicum-2.webp": {
     "source": "vonwright",
     "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00195.jpg"
@@ -1471,6 +1535,10 @@
     "source": "vonwright",
     "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00188.jpg"
   },
+  "birds/dendrocygna-eytoni.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav7Goul/page/n67"
+  },
   "birds/dessonornis-caffer.webp": {
     "source": "levaillant",
     "url": "https://commons.wikimedia.org/wiki/File:Bessonornis_bicolor_-_1796-1808_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ16300353.tif"
@@ -1510,6 +1578,10 @@
   "birds/dumetella-carolinensis.webp": {
     "source": "audubon",
     "url": "https://media.audubon.org/boa_illustration/plate-128-cat-bird.jpg"
+  },
+  "birds/edolisoma-tenuirostre.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav2Goul/page/n247"
   },
   "birds/egretta-garzetta.webp": {
     "source": "gould",
@@ -1743,6 +1815,10 @@
     "source": "gould",
     "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIRed-footed_Falcon.jpg"
   },
+  "birds/falcunculus-frontatus.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav2Goul/page/n323"
+  },
   "birds/ficedula-albicollis-2.webp": {
     "source": "vonwright",
     "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00142.jpg"
@@ -1850,6 +1926,10 @@
   "birds/gallinago-gallinago.webp": {
     "source": "gould",
     "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVSabines_Snipe_Common_Snipe.jpg"
+  },
+  "birds/gallinago-hardwickii.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav6Goul/page/n167"
   },
   "birds/gallinago-media-2.webp": {
     "source": "vonwright",
@@ -1995,6 +2075,10 @@
     "source": "gould",
     "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIGriffonVulture.jpg"
   },
+  "birds/haematopus-fuliginosus.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav6Goul/page/n39"
+  },
   "birds/haematopus-longirostris.webp": {
     "source": "gould-australia",
     "url": "https://www.biodiversitylibrary.org/page/48400629"
@@ -2090,6 +2174,10 @@
   "birds/hippolais-polyglotta.webp": {
     "source": "desmurs",
     "url": "https://commons.wikimedia.org/wiki/File:Hippolais_polyglotta_%26_Hippolais_icterina_1849.jpg"
+  },
+  "birds/hirundapus-caudacutus.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav2Goul/page/n47"
   },
   "birds/hirundo-neoxena.webp": {
     "source": "gould-australia",
@@ -2623,6 +2711,10 @@
     "source": "gould-australia",
     "url": "https://www.biodiversitylibrary.org/page/48703111"
   },
+  "birds/melithreptus-lunatus.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav4Goul/page/n299"
+  },
   "birds/melospiza-melodia.webp": {
     "source": "hines",
     "url": "https://commons.wikimedia.org/wiki/File:Melospiza_melodiaFJ03P03CA.JPG"
@@ -2671,6 +2763,10 @@
     "source": "gould-australia",
     "url": "https://www.biodiversitylibrary.org/page/48200552"
   },
+  "birds/microeca-fascinans.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav2Goul/page/n379"
+  },
   "birds/milvus-migrans.webp": {
     "source": "gould",
     "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIBlack_Kite.jpg"
@@ -2682,6 +2778,10 @@
   "birds/milvus-milvus.webp": {
     "source": "gould",
     "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIKite.jpg"
+  },
+  "birds/monarcha-melanopsis.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav2Goul/page/n387"
   },
   "birds/monticola-solitarius.webp": {
     "source": "gould",
@@ -2759,6 +2859,10 @@
     "source": "gould",
     "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIISpotted_Flycatcher.jpg"
   },
+  "birds/myiagra-inquieta.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav2Goul/page/n355"
+  },
   "birds/myiagra-rubecula.webp": {
     "source": "gould-australia",
     "url": "https://www.biodiversitylibrary.org/page/48200844"
@@ -2778,6 +2882,10 @@
   "birds/neophron-percnopterus.webp": {
     "source": "gould",
     "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIEgyptianVulture.jpg"
+  },
+  "birds/neosericornis-citreogularis.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav3Goul/page/n191"
   },
   "birds/netta-rufina-2.webp": {
     "source": "vonwright",
@@ -2810,6 +2918,10 @@
   "birds/numenius-arquata.webp": {
     "source": "gould",
     "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVCommon_Curlew.jpg"
+  },
+  "birds/numenius-madagascariensis.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav6Goul/page/n175"
   },
   "birds/numenius-phaeopus-2.webp": {
     "source": "vonwright",
@@ -2870,6 +2982,10 @@
   "birds/oriolus-sagittatus.webp": {
     "source": "gould-australia",
     "url": "https://www.biodiversitylibrary.org/page/48702814"
+  },
+  "birds/orthonyx-temminckii.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav4Goul/page/n407"
   },
   "birds/otus-scops.webp": {
     "source": "gould",
@@ -3038,6 +3154,10 @@
   "birds/phalaropus-lobatus.webp": {
     "source": "gould",
     "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVRed-necked_Phalarope.jpg"
+  },
+  "birds/phaps-chalcoptera.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav5Goul/page/n263"
   },
   "birds/phasianus-colchicus-2.webp": {
     "source": "vonwright",
@@ -3271,6 +3391,10 @@
     "source": "gould",
     "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVGolden_Plover.jpg"
   },
+  "birds/pluvialis-fulva.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav6Goul/page/n59"
+  },
   "birds/pluvialis-squatarola-2.webp": {
     "source": "vonwright",
     "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00331.jpg"
@@ -3363,6 +3487,10 @@
     "source": "gould",
     "url": "https://commons.wikimedia.org/wiki/File:The_birds_of_Europe_(1837)_(14563982960).jpg"
   },
+  "birds/pomatostomus-temporalis.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav4Goul/page/n91"
+  },
   "birds/pooecetes-gramineus.webp": {
     "source": "fuertes",
     "url": "https://commons.wikimedia.org/wiki/Category:Birds_of_New_York_(1912)#/media/File:Annual_report_(1912)_(17806778914).jpg"
@@ -3403,6 +3531,14 @@
     "source": "keulemans",
     "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Keulemans_Onze_vogels_3_09.jpg"
   },
+  "birds/psitteuteles-pusillus.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav5Goul/page/n223"
+  },
+  "birds/psophodes-olivaceus.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav3Goul/page/n67"
+  },
   "birds/pterocles-alchata.webp": {
     "source": "gould",
     "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVPin-tailed_Sand_Grouse.jpg"
@@ -3410,6 +3546,10 @@
   "birds/pterocles-orientalis.webp": {
     "source": "gould",
     "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVSand_Grouse.jpg"
+  },
+  "birds/ptilinopus-regina.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav5Goul/page/n227"
   },
   "birds/ptilonorhynchus-violaceus-2.webp": {
     "source": "commons-other",
@@ -3422,6 +3562,14 @@
   "birds/ptilonorhynchus-violaceus.webp": {
     "source": "commons-other",
     "url": "https://commons.wikimedia.org/wiki/File:Ptilonorhynchus_violaceus_male_1838.jpg"
+  },
+  "birds/ptiloris-paradiseus.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav4Goul/page/n411"
+  },
+  "birds/ptilotula-fusca.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav4Goul/page/n187"
   },
   "birds/ptyonoprogne-rupestris.webp": {
     "source": "gould",
@@ -3506,6 +3654,10 @@
   "birds/rhipidura-albiscapa.webp": {
     "source": "gould-australia",
     "url": "https://www.biodiversitylibrary.org/page/48200820"
+  },
+  "birds/rhipidura-leucophrys.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav2Goul/page/n351"
   },
   "birds/rhipidura-rufifrons-2.webp": {
     "source": "gould-australia",
@@ -3911,6 +4063,10 @@
     "source": "gould",
     "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIIWhite-bellied_Swift.jpg"
   },
+  "birds/tachyspiza-fasciata.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav1Goul/page/n203"
+  },
   "birds/tadorna-ferruginea.webp": {
     "source": "gould",
     "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeVRuddy_Sheldrake.jpg"
@@ -3999,6 +4155,10 @@
     "source": "gould",
     "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVLittle_Ring-Dottrell.jpg"
   },
+  "birds/thinornis-melanops.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav6Goul/page/n87"
+  },
   "birds/threskiornis-molucca.webp": {
     "source": "gould-australia",
     "url": "https://www.biodiversitylibrary.org/page/48400770"
@@ -4007,6 +4167,10 @@
     "source": "audubon",
     "url": "https://media.audubon.org/boa_illustration/plate-78-great-carolina-wren.jpg"
   },
+  "birds/todiramphus-macleayii.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav2Goul/page/n103"
+  },
   "birds/todiramphus-sanctus-2.webp": {
     "source": "gould-australia",
     "url": "https://www.biodiversitylibrary.org/page/48200572"
@@ -4014,6 +4178,10 @@
   "birds/todiramphus-sanctus.webp": {
     "source": "commons-broinowski",
     "url": "https://commons.wikimedia.org/wiki/File:The_birds_of_Australia_(16880941829).jpg"
+  },
+  "birds/todiramphus-sordidus.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav2Goul/page/n99"
   },
   "birds/toxostoma-rufum.webp": {
     "source": "audubon",
@@ -4026,6 +4194,10 @@
   "birds/trichoglossus-chlorolepidotus.webp": {
     "source": "gould-australia",
     "url": "https://www.biodiversitylibrary.org/page/48401130"
+  },
+  "birds/trichoglossus-concinnus.webp": {
+    "source": "gould-australia",
+    "url": "https://archive.org/details/birdsAustraliav5Goul/page/n215"
   },
   "birds/trichoglossus-moluccanus.webp": {
     "source": "gould-australia",
