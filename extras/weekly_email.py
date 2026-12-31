@@ -208,7 +208,8 @@ def real_week(end: date, base: str) -> dict:
     counts = {canonical(r["scientific_name"]): int(r["count"]) for r in week}
     alltime = _get(base, "analytics/species/summary")
     began = min(
-        datetime.fromisoformat(r["first_heard"]).date() for r in alltime if r.get("first_heard")
+        (datetime.fromisoformat(r["first_heard"]).date() for r in alltime if r.get("first_heard")),
+        default=end,
     )
     young = (end - began).days < YOUNG_DAYS
 
